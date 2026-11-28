@@ -1,28 +1,36 @@
-
-# Bike Management System
+# 🏍️ Bike Management System
 
 A full-stack web application designed to help users manage their bikes, documents, service history, expenses, and personal profiles in one place.
 
-## Features
+The application provides a simple and user-friendly interface to maintain bike-related information and track important records efficiently.
+
+## 🌐 Live Demo
+
+[Visit Bike Management System](https://polite-gecko-b549e7.netlify.app/)
+
+## ✨ Features
 
 - User Registration and Login
 - Email OTP Verification
-- Forgot and Reset Password
+- Forgot Password and Reset Password
 - Bike Registration and Management
 - Search Bikes by Registration Number
-- Document Upload and Management
+- Document Upload, View, Edit, and Delete
 - Document Expiry Status Tracking
 - Service History Management
-- Expense Tracking
+- Service Expense Calculation
+- Expense Tracking and Management
 - User Profile Management
 - Password Change
-- Multi-user Data Separation
+- Dashboard with Analytics
+- Six-Month Expense Chart
+- Multi-User Data Separation
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 ### Frontend
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 
 ### Backend
@@ -33,23 +41,31 @@ A full-stack web application designed to help users manage their bikes, document
 - MongoDB
 - Mongoose
 
-### Other Tools
+### Libraries and Tools
+- Nodemailer
+- Resend
+- Multer
+- bcryptjs
 - Git
 - GitHub
-- Nodemailer
-- Multer
+- Netlify
+- Render
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 BIKE MANAGEMENT/
+│
 ├── Backend/
 │   ├── config/
 │   ├── controllers/
 │   ├── middleware/
 │   ├── models/
 │   ├── routes/
-│   └── server.js
+│   ├── uploads/
+│   ├── server.js
+│   └── package.json
+│
 ├── index.html
 ├── dashboard.html
 ├── mybike.html
@@ -57,67 +73,10 @@ BIKE MANAGEMENT/
 ├── servicehistory.html
 ├── expenses.html
 ├── profile.html
+│
 ├── script.js
 ├── style.css
 └── README.md
 ```
 
-## Installation and Setup
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/svganesh0007-art/bike-management-system.git
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd bike-management-system
-```
-
-3. Install backend dependencies:
-
-```bash
-cd Backend
-npm install
-```
-
-4. Create a `.env` file inside the Backend folder and configure:
-
-```env
-PORT=5001
-MONGO_URI=your_mongodb_connection_string
-EMAIL_USER=your_email
-EMAIL_PASS=your_email_app_password
-```
-
-5. Start the backend server:
-
-```bash
-node server.js
-```
-
-6. Open `index.html` using Live Server.
-
-## Security
-
-- Passwords are hashed using bcrypt.
-- Email OTP verification is implemented.
-- User-specific data access is maintained.
-- Environment variables are used for sensitive credentials.
-
-## Author
-
-**Vasantha Ganesh S**
-
-B.Tech – Artificial Intelligence and Data Science
-
-National Engineering College
-
-
-## Project Screenshots
-
-### Dashboard
-
-![Bike Management Dashboard](screenshots/dashboard.png)
+## ⚙
