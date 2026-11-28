@@ -4,7 +4,7 @@ const bikeSelect = document.getElementById("bikeId");
 const expenseList = document.getElementById("expenseList");
 const message = document.getElementById("message");
 
-const API = "http://https://bike-management-system.onrender.com/api/api";
+const API = "https://bike-management-system.onrender.com/api";
 const userId = sessionStorage.getItem("userId");
 
 let editingExpenseId = null;
@@ -21,7 +21,7 @@ async function loadBikes() {
         const response = await fetch(`${API}/bikes/my-bikes/${userId}`);
         const data = await response.json();
 
-        if (!response.ok || data.bikes.length === 0) {
+        if (!response.ok || !data.bikes || data.bikes.length === 0) {
             bikeSelect.innerHTML = '<option value="">No bikes registered</option>';
             return;
         }
