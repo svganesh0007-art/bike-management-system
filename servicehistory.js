@@ -4,7 +4,7 @@ const bikeSelect = document.getElementById("bikeId");
 const serviceList = document.getElementById("serviceList");
 const message = document.getElementById("message");
 
-const API = "http://https://bike-management-system.onrender.com/api/api";
+const API = "https://bike-management-system.onrender.com/api";
 const userId = sessionStorage.getItem("userId");
 
 let editingServiceId = null;
@@ -45,6 +45,7 @@ async function loadServices() {
 
     if (!bikeId) {
         serviceList.innerHTML = "<p>Select a bike to view service records.</p>";
+        document.getElementById("totalExpenses").textContent = "₹0";
         return;
     }
 
@@ -61,11 +62,12 @@ async function loadServices() {
         }
 
         const total = data.services.reduce((sum, service) => {
-    return sum + Number(service.amount);
-}, 0);
+            return sum + Number(service.amount);
+        }, 0);
 
-document.getElementById("totalExpenses").textContent =
-    "₹" + total.toLocaleString("en-IN");
+        document.getElementById("totalExpenses").textContent =
+            "₹" + total.toLocaleString("en-IN");
+
         if (data.services.length === 0) {
             serviceList.innerHTML = "<p>No service records available.</p>";
             return;
